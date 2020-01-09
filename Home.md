@@ -11,3 +11,5 @@ Welcome to the yaseru wiki!
 * 脈拍
 
 PandasとMatplotlibでデータ解析をする。Fitbitのダッシュボードではできないようなデータ解析がしたい。
+
+日次、週次、月次のレポート機能
